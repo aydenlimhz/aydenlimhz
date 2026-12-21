@@ -5,7 +5,7 @@
 <h2 align="center">Ayden Lim</h2>
 
 <p align="center">
-  Biological Sciences at NTU. Been dabbling with AI systems for 2 years.
+  Biological Sciences at NTU. Been dabbling with AI systems for 2 years+!
 </p>
 
 <p align="center">
