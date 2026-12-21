@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/my-agents.gif" alt="my agents" width="320" />
+</p>
 
-<!--
-**aydenlimhz/aydenlimhz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">Ayden Lim</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  Biological Sciences at NTU. Been dabbling with AI systems for 2 years.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://www.linkedin.com/in/limhauzhong/" target="_blank">
+    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:aydenlimhz@gmail.com">
+    <img src="./assets/btn-email.svg" alt="Email aydenlimhz@gmail.com" height="36" />
+  </a>
+</p>
