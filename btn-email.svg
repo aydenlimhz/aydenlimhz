@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="36" viewBox="0 0 214 36" fill="none">
+  <rect x="0.5" y="0.5" width="213" height="35" rx="3" fill="#24292F"/>
+  <!-- Simple Envelope Icon -->
+  <rect x="13" y="10.5" width="19" height="15" rx="2" stroke="#FFFFFF" stroke-width="1.6" fill="none"/>
+  <path d="M14.2 11.8L22.5 18.2L30.8 11.8" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="43" y="23" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" font-weight="400">aydenlimhz@gmail.com</text>
+</svg>
